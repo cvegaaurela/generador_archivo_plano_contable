@@ -1,0 +1,11 @@
+﻿concepto;palabras_clave;base_minima_uvt;tarifa_declarante;tarifa_no_declarante;tarifa_persona_natural;cuenta_gasto;cuenta_retencion
+compras;resma|papel|toner|tornillo|cemento|pintura|computador|portatil|mercancia|insumo|silla|escritorio;10;2.5;3.5;;143501;236540
+servicios;servicio|mantenimiento|reparacion|instalacion|publicidad|diseno|mensajeria;2;4;6;;513595;236525
+honorarios;honorarios|asesoria|consultoria|auditoria|revisoria;0;11;11;10;511095;236515
+arrendamiento_inmueble;arrendamiento local|arriendo local|canon de arrendamiento|arrendamiento oficina|arriendo oficina;10;3.5;3.5;;512010;236530
+arrendamiento_mueble;alquiler de equipo|alquiler equipo|arrendamiento de equipo|alquiler de maquinaria;0;4;4;;512095;236530
+transporte_carga;transporte de carga|flete|acarreo;2;1;1;;513550;236525
+restaurante_hotel;almuerzo|restaurante|hospedaje|alojamiento|hotel;2;3.5;3.5;;519560;236525
+aseo_vigilancia;aseo|vigilancia;2;2;2;;513505;236525
+software;licencia de software|licenciamiento|suscripcion software;0;3.5;3.5;;513595;236540
+combustibles;gasolina|acpm|diesel|combustible;0;0.1;0.1;;519535;236540
